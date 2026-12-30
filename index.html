@@ -1,164 +1,279 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Huthaifa Aref | مطور تطبيقات الموبايل</title>
-    <style>
-        :root {
-            --bg-dark: #0B0E14;
-            --surface-dark: #151922;
-            --card-bg: #1E2430;
-            --accent-cyan: #00E5FF;
-            --accent-green: #00E676;
-            --text-primary: #FFFFFF;
-            --text-secondary: #9DA8B6;
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-        body {
-            background-color: var(--bg-dark);
-            color: var(--text-primary);
-            line-height: 1.6;
-            padding: 20px;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px 0;
-        }
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            background: var(--surface-dark);
-            border-radius: 16px;
-            border: 1px solid #232A38;
-            margin-bottom: 24px;
-        }
-        .avatar {
-            width: 90px;
-            height: 90px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-green));
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 36px;
-            font-weight: bold;
-            color: var(--bg-dark);
-            margin-bottom: 16px;
-        }
-        h1 {
-            font-size: 26px;
-            margin-bottom: 8px;
-            color: var(--text-primary);
-        }
-        .subtitle {
-            font-size: 15px;
-            color: var(--text-secondary);
-        }
-        .card {
-            background: var(--card-bg);
-            border-radius: 14px;
-            padding: 24px;
-            margin-bottom: 20px;
-            border: 1px solid #2B3345;
-        }
-        .card h2 {
-            font-size: 20px;
-            color: var(--accent-cyan);
-            margin-bottom: 12px;
-        }
-        .app-item {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            background: var(--surface-dark);
-            padding: 16px;
-            border-radius: 12px;
-            margin-top: 12px;
-        }
-        .app-icon {
-            font-size: 32px;
-        }
-        .app-info h3 {
-            font-size: 17px;
-            color: var(--text-primary);
-        }
-        .app-info p {
-            font-size: 13px;
-            color: var(--text-secondary);
-        }
-        .links {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-top: 16px;
-        }
-        a.btn {
-            display: inline-block;
-            background: var(--surface-dark);
-            color: var(--accent-cyan);
-            padding: 10px 18px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: bold;
-            border: 1px solid #2B3345;
-            transition: all 0.2s ease;
-        }
-        a.btn:hover {
-            background: var(--accent-cyan);
-            color: var(--bg-dark);
-        }
-        footer {
-            text-align: center;
-            padding: 30px 10px;
-            color: var(--text-secondary);
-            font-size: 13px;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng. Huthaifa Aref | مهندس برمجيات ونظم شبكات</title>
+  <meta name="description" content="معرض أعمال المهندس حذيفة عارف (dev-huthaifa) — تطوير تطبيقات الويب والموبايل، مهارات وكلاء الذكاء الاصطناعي، وهندسة الشبكات." />
+  <meta name="author" content="Huthaifa Aref" />
+  <meta property="og:title" content="Eng. Huthaifa Aref | Software Engineer & Network Admin" />
+  <meta property="og:description" content="Full-Stack Software Engineer, Mobile Developer (Kotlin, Flutter, React, Node.js), AI Agent Skills Author & MikroTik Network Architect." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dev-huthaifa.github.io/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/239861121?v=4" />
+  <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/239861121?v=4" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#projects" data-i18n="skipToProjects">تخطي إلى المشاريع</a>
 
-<div class="container">
-    <header>
-        <div class="avatar">HA</div>
-        <h1>Eng. Huthaifa Aref</h1>
-        <p class="subtitle">Mobile Application Developer & Security Specialist</p>
-        <p style="margin-top: 8px; color: var(--accent-green); font-size: 14px;">اليمن - صنعاء</p>
-    </header>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Huthaifa Aref Home">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span class="brand-text">
+          <strong>dev-huthaifa</strong>
+          <small data-i18n="brandRole">مهندس برمجيات</small>
+        </span>
+      </a>
 
-    <div class="card">
-        <h2>📱 التطبيقات المطورة (Published Applications)</h2>
-        <div class="app-item">
-            <div class="app-icon">📷</div>
-            <div class="app-info">
-                <h3>خزنة الكاميرا (Camera Vault)</h3>
-                <p>تطبيق أمني متطور يدمج بين كاميرا احترافية مموهة وخزنة مشفرة بتشفير عسكري AES-256 مع ميزة الجوال الثاني والفضاء المعزول.</p>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#featured" data-i18n="navFeatured">المميزة</a>
+        <a href="#projects" data-i18n="navProjects">كل المشاريع</a>
+        <a href="#stack" data-i18n="navStack">الخبرات</a>
+        <a href="#policies" data-i18n="navPolicies">التحقق والسياسات</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="langToggle" class="control-btn" type="button" aria-label="Switch Language">EN</button>
+        <button id="themeToggle" class="control-btn icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <div class="identity-row">
+            <img
+              class="avatar"
+              src="https://avatars.githubusercontent.com/u/239861121?v=4"
+              alt="Eng. Huthaifa Aref"
+              width="76"
+              height="76"
+              loading="eager"
+            />
+            <div class="identity-meta">
+              <div class="status-line">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="heroLocation">صنعاء، اليمن · متاح للمشاريع التقنية</span>
+              </div>
+              <h1 data-i18n="heroName">م. حذيفة عارف</h1>
+              <p class="handle">Eng. Huthaifa Aref · <span class="mono">@dev-huthaifa</span></p>
             </div>
+          </div>
+
+          <p class="hero-bio" data-i18n="heroBio">
+            مهندس برمجيات متكامل ومطور تطبيقات موبايل وويب باستخدام Kotlin و Flutter و React و Node.js، ومصمم أنظمة شبكات MikroTik وحلول جودة الخدمة وأتمتة وكلاء الذكاء الاصطناعي.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/dev-huthaifa" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span data-i18n="btnGithub">حساب GitHub</span>
+            </a>
+            <a class="btn btn-secondary" href="https://wa.me/967772867309" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span data-i18n="btnWhatsapp">واتساب</span>
+            </a>
+            <a class="btn btn-secondary" href="mailto:eng.huthaifa.aref.1611@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span data-i18n="btnEmail">البريد الإلكتروني</span>
+            </a>
+          </div>
         </div>
-    </div>
 
-    <div class="card">
-        <h2>🔒 التحقق والسياسات الإعلانية (Developer Policies)</h2>
-        <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 12px;">
-            هذا الموقع هو النطاق الرسمي المعتمد لتوثيق وحماية الإعلانات الرقمية وملف التحقق القياسي (app-ads.txt) الصادر من IAB لشبكات Unity Ads و Google AdMob.
-        </p>
-        <div class="links">
-            <a href="app-ads.txt" class="btn" target="_blank">📄 عرض ملف app-ads.txt المعتمد</a>
-            <a href="mailto:eng.huthaifa.aref.1611@gmail.com" class="btn">✉️ تواصل مع المطور</a>
+        <aside class="hero-stats" aria-label="Portfolio Statistics">
+          <div class="stat-item">
+            <span class="stat-value" id="statProjects">3</span>
+            <span class="stat-label" data-i18n="statProjects">مشاريع منشورة</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statStars">8</span>
+            <span class="stat-label" data-i18n="statStars">نجوم GitHub</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statForks">2</span>
+            <span class="stat-label" data-i18n="statForks">نسخ Fork</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statUpdated">2026</span>
+            <span class="stat-label" data-i18n="statSync">مزامنة حية مع GitHub</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="featuredTitle">مشاريع مختارة</h2>
+            <p class="section-subtitle" data-i18n="featuredSubtitle">أبرز الأنظمة والمشاريع مفتوحة المصدر المختبرة في بيئات عمل حقيقية.</p>
+          </div>
         </div>
+        <div id="featuredGrid" class="featured-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- All Projects Directory -->
+    <section id="projects" class="section section-bordered">
+      <div class="container">
+        <div class="section-header directory-header">
+          <div>
+            <h2 data-i18n="allProjectsTitle">دليل المشاريع</h2>
+            <p class="section-subtitle" id="syncStatus" data-i18n="allProjectsSubtitle">يتحدث تلقائياً من مستودعات GitHub العامة بالإضافة إلى المشاريع المضافة يدوياً.</p>
+          </div>
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button id="viewGrid" class="toggle-btn active" type="button" aria-pressed="true" data-i18n="viewGrid">شبكة</button>
+            <button id="viewList" class="toggle-btn" type="button" aria-pressed="false" data-i18n="viewList">قائمة</button>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input id="searchInput" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن مشروع، لغة، أو تقنية..." aria-label="Search projects" />
+          </div>
+
+          <select id="sortSelect" class="sort-select" aria-label="Sort projects">
+            <option value="updated" data-i18n="sortUpdated">الأحدث تحديثاً</option>
+            <option value="stars" data-i18n="sortStars">الأكثر نجوماً</option>
+            <option value="name" data-i18n="sortName">الترتيب الأبجدي</option>
+          </select>
+        </div>
+
+        <div id="filterTabs" class="filter-tabs" role="tablist" aria-label="Filter projects by category"></div>
+
+        <div id="projectsContainer" class="projects-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p data-i18n="emptyMessage">لا توجد مشاريع مطابقة للبحث الحالي.</p>
+          <button id="resetFiltersBtn" class="btn btn-secondary" type="button" data-i18n="resetFilters">إعادة عرض الكل</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Stack -->
+    <section id="stack" class="section section-bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 data-i18n="stackTitle">المهارات والتخصصات الهندسية</h2>
+            <p class="section-subtitle" data-i18n="stackSubtitle">التقنيات والمنهجيات الأساسية التي أعتمد عليها في بناء التطبيقات والأنظمة.</p>
+          </div>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-group">
+            <h3 data-i18n="stackMobile">تطبيقات الموبايل والأمن</h3>
+            <ul>
+              <li>Kotlin &amp; Android CameraX</li>
+              <li>Flutter &amp; Dart</li>
+              <li>AES-256-GCM / PBKDF2</li>
+              <li>Offline-First Architecture</li>
+            </ul>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stackWeb">تطوير الويب المتكامل</h3>
+            <ul>
+              <li>React &amp; Next.js</li>
+              <li>Node.js &amp; REST APIs</li>
+              <li>TypeScript / Tailwind CSS</li>
+              <li>Firebase &amp; Databases</li>
+            </ul>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stackAI">الذكاء الاصطناعي والأتمتة</h3>
+            <ul>
+              <li>Agent Skills (SKILL.md)</li>
+              <li>Prompt Engineering &amp; Arabic NLP</li>
+              <li>MCP Integrations</li>
+              <li>Workflow Automation</li>
+            </ul>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stackNet">الشبكات والبنية التحتية</h3>
+            <ul>
+              <li>MikroTik RouterOS &amp; Scripting</li>
+              <li>Queue Tree, PCQ &amp; Hybrid QoS</li>
+              <li>Starlink Multi-User Tuning</li>
+              <li>Bandwidth Control &amp; Diagnostics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Developer Verification & Policies -->
+    <section id="policies" class="section section-bordered">
+      <div class="container">
+        <div class="policy-panel">
+          <div class="policy-content">
+            <h2 data-i18n="policyTitle">التحقق الرسمي وسياسات الإعلانات</h2>
+            <p data-i18n="policyBody">
+              يُعد هذا النطاق المرجع الرسمي المعتمد لتوثيق ملف app-ads.txt القياسي الصادر عن IAB لشبكات Google AdMob و Unity Ads الخاصة بتطبيقات المطور.
+            </p>
+          </div>
+          <div class="policy-actions">
+            <a class="btn btn-secondary mono" href="app-ads.txt" target="_blank" rel="noopener noreferrer">app-ads.txt</a>
+            <a class="btn btn-secondary" href="mailto:eng.huthaifa.aref.1611@gmail.com" data-i18n="btnContactDev">التواصل مع المطور</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">© 2026 Eng. Huthaifa Aref. جميع الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="https://github.com/dev-huthaifa" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="app-ads.txt" target="_blank" rel="noopener noreferrer">app-ads.txt</a>
+        <a href="mailto:eng.huthaifa.aref.1611@gmail.com">Email</a>
+        <a href="#top" data-i18n="backToTop">العودة للأعلى</a>
+      </div>
     </div>
+  </footer>
 
-    <footer>
-        <p>© 2026 Eng. Huthaifa Aref. جميع الحقوق محفوظة.</p>
-    </footer>
-</div>
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
 
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/app.js"></script>
 </body>
 </html>

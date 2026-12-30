@@ -1,0 +1,124 @@
+{
+  "projects": [
+    {
+      "id": "colloquial-to-legendary-prompt",
+      "repo": "colloquial-to-legendary-prompt",
+      "featured": true,
+      "category": "ai",
+      "status": "open-source",
+      "title": {
+        "ar": "مهارة تحويل العامية إلى برومبت احترافي",
+        "en": "Colloquial-to-Legendary Prompt"
+      },
+      "summary": {
+        "ar": "مهارة مفتوحة المصدر تفك شفرة اللهجات العربية والعربيزي والمصطلحات المعرّبة وتحوّلها إلى برومبتات هندسية دقيقة متوافقة مع سياق مشروعك.",
+        "en": "Open-standard Agent Skill (SKILL.md) that decodes Gulf, Egyptian, Levantine, and Maghrebi Arabic dialects, Arabizi, and mixed tech slang into senior-level AI engineering prompts."
+      },
+      "highlights": {
+        "ar": [
+          "دعم اللهجات الخليجية والمصرية والشامية والمغاربية والعربيزي",
+          "فحص تلقائي لسياق المشروع (package.json, pubspec.yaml, AGENTS.md)",
+          "وضعان للعمل: توليد البرومبت للنسخ أو الترقية والتنفيذ الفوري",
+          "متوافقة مع Claude Code و Cursor و Codex و Antigravity"
+        ],
+        "en": [
+          "Multi-dialect dictionary covering Gulf, Egyptian, Levantine, Maghrebi & Arabizi",
+          "Context-aware grounding using actual repo manifests and rule files",
+          "Dual modes: copy-ready prompt generator or silent upgrade & execute",
+          "Compatible with Claude Code, Cursor, Codex, and Antigravity"
+        ]
+      },
+      "language": "Markdown / SKILL.md",
+      "tags": ["agent-skills", "arabic", "prompt-engineering", "claude-code", "cursor", "MIT"],
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-30T21:20:13Z",
+      "githubUrl": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt",
+      "primaryAction": {
+        "label": { "ar": "عرض الإصدار v1.0.0", "en": "Release v1.0.0" },
+        "url": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt/releases/tag/v1.0.0"
+      },
+      "installCommand": "npx skills add dev-huthaifa/colloquial-to-legendary-prompt"
+    },
+    {
+      "id": "cameravault",
+      "repo": "CameraVault",
+      "featured": true,
+      "category": "mobile",
+      "status": "open-source",
+      "title": {
+        "ar": "خزنة الكاميرا السرية",
+        "en": "CameraVault"
+      },
+      "summary": {
+        "ar": "تطبيق أندرويد أمني مموّه بالكامل ككاميرا عالية الدقة، يحفظ الصور والفيديوهات والمستندات بتشفير عسكري AES-256-GCM مع إيماءة فتح سرية والتقاط صورة المتطفل.",
+        "en": "Disguised Android HD Camera Vault with military-grade AES-256-GCM encryption, PBKDF2 key derivation, secret circle gesture unlock, and intruder selfie protection."
+      },
+      "highlights": {
+        "ar": [
+          "تمويه كامل ككاميرا HD حقيقية مبنية بواسطة Android CameraX",
+          "تشفير AES-256-GCM مع PBKDF2 و Salt عشوائي و IV فريد لكل ملف",
+          "فتح سري برسم دائرة أو نقرات سريعة مع اهتزاز تفاعلي خفي",
+          "معاينة داخل الذاكرة دون ترك ملفات غير مشفرة على الجهاز"
+        ],
+        "en": [
+          "Full functional HD camera camouflage built with Android CameraX",
+          "AES-256-GCM local encryption with PBKDF2WithHmacSHA256 & unique IVs",
+          "Secret circle gesture / rapid tap trigger with subtle haptic feedback",
+          "In-memory decryption preview with zero unencrypted files left on disk"
+        ]
+      },
+      "language": "Kotlin",
+      "tags": ["android", "kotlin", "aes-256-gcm", "camerax", "security", "privacy"],
+      "stars": 4,
+      "forks": 1,
+      "updatedAt": "2026-10-19T13:58:39Z",
+      "githubUrl": "https://github.com/dev-huthaifa/CameraVault",
+      "primaryAction": {
+        "label": { "ar": "تحميل APK", "en": "Download APK" },
+        "url": "https://github.com/dev-huthaifa/CameraVault/releases/latest/download/CameraVault_v1.0_Signed.apk"
+      },
+      "installCommand": ""
+    },
+    {
+      "id": "mikrotik-v9-qos",
+      "repo": "MikroTik-V9-Priority-Hybrid-QoS",
+      "featured": true,
+      "category": "networking",
+      "status": "production",
+      "title": {
+        "ar": "نظام جودة الخدمة الهجين لشبكات مايكروتك V9",
+        "en": "MikroTik V9 Priority Hybrid QoS"
+      },
+      "summary": {
+        "ar": "نظام QoS مجرّب فعلياً لإدارة أكثر من 200 مستخدم Hotspot على خط Starlink باستخدام RouterOS 6.x مع متحكم عرض نطاق تكيفي ذكي DynBW V9.",
+        "en": "Production-tested QoS system for MikroTik RouterOS 6.x managing 200+ hotspot users over Starlink with Queue Tree, PCQ, and adaptive DynBW V9 bandwidth control."
+      },
+      "highlights": {
+        "ar": [
+          "إدارة مستقرة لأكثر من 200 مستخدم متزامن دون هبوط سرعة الألعاب",
+          "متحكم عرض نطاق ديناميكي يراقب الاستهلاك كل دقيقة ويمنع الاختناق",
+          "فصل ذكي لحزم ACK والألعاب والبث والتحميل باستخدام Queue Tree و PCQ",
+          "قواعد حماية وأمان واسترجاع سريع عند الطوارئ"
+        ],
+        "en": [
+          "Stable management for 200+ concurrent hotspot users on variable Starlink links",
+          "Adaptive DynBW V9 state machine (Stable / Growing / Congested / Critical)",
+          "Queue Tree + PCQ separation for gaming, streaming, ACK, and bulk traffic",
+          "Battle-tested safety rules, MSS clamping, and instant rollback commands"
+        ]
+      },
+      "language": "RouterOS Script",
+      "tags": ["mikrotik", "routeros", "starlink", "qos", "pcq", "networking", "isp"],
+      "stars": 4,
+      "forks": 1,
+      "updatedAt": "2026-09-21T12:07:27Z",
+      "githubUrl": "https://github.com/dev-huthaifa/MikroTik-V9-Priority-Hybrid-QoS",
+      "primaryAction": {
+        "label": { "ar": "عرض السكربت", "en": "View Repository" },
+        "url": "https://github.com/dev-huthaifa/MikroTik-V9-Priority-Hybrid-QoS"
+      },
+      "installCommand": ""
+    }
+  ]
+}
