@@ -7,36 +7,36 @@
       "category": "ai",
       "status": "open-source",
       "title": {
-        "ar": "مهارة تحويل العامية إلى برومبت احترافي",
-        "en": "Colloquial-to-Legendary Prompt"
+        "ar": "مهارة تحويل العامية إلى برومبت احترافي (v2.0)",
+        "en": "Colloquial-to-Legendary Prompt (v2.0)"
       },
       "summary": {
-        "ar": "مهارة مفتوحة المصدر تفك شفرة اللهجات العربية والعربيزي والمصطلحات المعرّبة وتحوّلها إلى برومبتات هندسية دقيقة متوافقة مع سياق مشروعك.",
-        "en": "Open-standard Agent Skill (SKILL.md) that decodes Gulf, Egyptian, Levantine, and Maghrebi Arabic dialects, Arabizi, and mixed tech slang into senior-level AI engineering prompts."
+        "ar": "طبقة ذكاء مفتوحة المصدر تحوّل اللهجات العربية (اليمنية والخليجية والمصرية والشامية والمغاربية) والعربيزي إلى مواصفات تنفيذية دقيقة مع ضبط الافتراضات وحماية السياق.",
+        "en": "Intent-to-Execution Intelligence Layer (SKILL.md) decoding Yemeni, Gulf, Egyptian, Levantine, and Maghrebi Arabic dialects, Arabizi, and tech slang into assumption-controlled, context-safe prompts."
       },
       "highlights": {
         "ar": [
-          "دعم اللهجات الخليجية والمصرية والشامية والمغاربية والعربيزي",
-          "فحص تلقائي لسياق المشروع (package.json, pubspec.yaml, AGENTS.md)",
-          "وضعان للعمل: توليد البرومبت للنسخ أو الترقية والتنفيذ الفوري",
-          "متوافقة مع Claude Code و Cursor و Codex و Antigravity"
+          "فهم النية أولاً وضبط الافتراضات (مؤكد / مستنتج / مجهول) ومنع حشو المصطلحات",
+          "دعم اللهجة اليمنية والخليجية والمصرية والشامية والمغاربية والعربيزي",
+          "حماية السياق من حقن الأوامر (Prompt Injection) و5 قوالب تكيفية حسب نوع المهمة",
+          "مجموعة اختبارات معيارية (8 حالات) للتحقق من الجودة ومنع التراجع"
         ],
         "en": [
-          "Multi-dialect dictionary covering Gulf, Egyptian, Levantine, Maghrebi & Arabizi",
-          "Context-aware grounding using actual repo manifests and rule files",
-          "Dual modes: copy-ready prompt generator or silent upgrade & execute",
-          "Compatible with Claude Code, Cursor, Codex, and Antigravity"
+          "Intent Understanding Engine, Assumption Control & anti-buzzword Relevance Filter",
+          "Curated Yemeni, Gulf, Egyptian, Levantine, Maghrebi & Arabizi dialect mapping",
+          "Prompt Injection defense for untrusted repo files & 5 adaptive task blueprints",
+          "8-case benchmark & regression evaluation suite"
         ]
       },
       "language": "Markdown / SKILL.md",
-      "tags": ["agent-skills", "arabic", "prompt-engineering", "claude-code", "cursor", "MIT"],
+      "tags": ["agent-skills", "arabic", "prompt-engineering", "intent-engine", "claude-code", "MIT"],
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-30T21:20:13Z",
+      "updatedAt": "2026-12-31T23:30:00Z",
       "githubUrl": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt",
       "primaryAction": {
-        "label": { "ar": "عرض الإصدار v1.0.0", "en": "Release v1.0.0" },
-        "url": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt/releases/tag/v1.0.0"
+        "label": { "ar": "الإصدار v2.0.0", "en": "Release v2.0.0" },
+        "url": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt/releases/latest"
       },
       "installCommand": "npx skills add dev-huthaifa/colloquial-to-legendary-prompt"
     },
