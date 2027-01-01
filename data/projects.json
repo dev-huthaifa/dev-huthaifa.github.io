@@ -7,8 +7,8 @@
       "category": "ai",
       "status": "open-source",
       "title": {
-        "ar": "مهارة تحويل العامية إلى برومبت احترافي (v2.0)",
-        "en": "Colloquial-to-Legendary Prompt (v2.0)"
+        "ar": "مهارة تحويل العامية إلى برومبت احترافي (v2.1)",
+        "en": "Colloquial-to-Legendary Prompt (v2.1)"
       },
       "summary": {
         "ar": "طبقة ذكاء مفتوحة المصدر تحوّل اللهجات العربية (اليمنية والخليجية والمصرية والشامية والمغاربية) والعربيزي إلى مواصفات تنفيذية دقيقة مع ضبط الافتراضات وحماية السياق.",
@@ -35,7 +35,7 @@
       "updatedAt": "2026-12-31T23:30:00Z",
       "githubUrl": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt",
       "primaryAction": {
-        "label": { "ar": "الإصدار v2.0.0", "en": "Release v2.0.0" },
+        "label": { "ar": "الإصدار v2.1.0", "en": "Release v2.1.0" },
         "url": "https://github.com/dev-huthaifa/colloquial-to-legendary-prompt/releases/latest"
       },
       "installCommand": "npx skills add dev-huthaifa/colloquial-to-legendary-prompt"
